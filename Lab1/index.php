@@ -25,6 +25,29 @@
     <footer>
         <div class="footer">
             <h2>Создать веб-страницу с динамическим контентом. Загрузить код в удаленный репозиторий.</h2>
+            <p>251-321 Нажесткин Сергей Алексеевич</p>
+            <div class="footer-sections">
+                <div class="footer-section">
+                    <p>Тема 1. Ознакомление. Настройка окружения.</p>
+                    <a href="#">2.1.Домашняя работа: Hello, World!</a>
+                    <a href="#">4.1. Домашняя работа: Feedback Form.</a>
+                </div>
+                <div class="footer-section">
+                    <p>Тема 2.Язык программирования PHP.</p>
+                    <a href="#">1.2. Домашняя работа: Solve the equation.</a>
+                    <a href="#">2.2. Домашняя работа: Calculator.</a>
+                    <a href="#">5.1.Домашняя работа: "Notebook".</a>
+                </div>
+                <div class="footer-section">
+                    <p>Тема 3. Framework на языке PHP.</p>
+                    <a href="#">1.1. Домашняя работа.</a>
+                    <a href="#">2.1.Домашняя работа с роутингом.</a>
+                    <a href="#">2.2. Домашняя работа с представлением.</a>
+                    <a href="#">3.1.Домашняя работа.</a>
+                    <a href="#">4.1. Домашняя работа.</a>
+                    <a href="#">6. Итоговая работа.</a>
+                </div>
+            </div>
         </div>
     </footer>
 </body>

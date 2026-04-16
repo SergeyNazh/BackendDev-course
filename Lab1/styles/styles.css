@@ -8,6 +8,7 @@ html, body {
 }
 
 * {
+    font-family: sans-serif;
     box-sizing: border-box;
 }
 
@@ -54,11 +55,17 @@ main {
 }
 
 #nav-bar > ul > li:nth-of-type(2) > h1 {
-    font-size: 2.5rem;
+    font-size: 2rem;
 }
 
 .footer {
     position: fixed;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, auto);
+    justify-content: center;
+    row-gap: 10px;
+    column-gap: 10px;;
     bottom: 0;
     left: 0;
     right: 0;
@@ -67,7 +74,49 @@ main {
 }
 
 .footer > h2 {
+    grid-column: 1/4;
+    grid-row: 1/2;
     text-align: center;
     padding: 0;
     margin: 0;
+}
+
+.footer > p {
+    grid-column: 1/4;
+    grid-row: 2/3;
+    text-align: center;
+    font-size: 1.3rem;
+    padding: 0;
+    margin: 0;
+}
+
+.footer > .footer-sections {
+    grid-column: 1/4;
+    grid-row: 3/4;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    column-gap: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer > .footer-sections > .footer-section > p {
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 0;
+    margin: 0;
+}
+
+.footer > .footer-sections > .footer-section > p + a {
+    margin-top: 15px;
+}
+
+.footer > .footer-sections > .footer-section > a {
+    display: block;
+}
+
+.footer > .footer-sections > .footer-section > a + a {
+    margin-top: 7px;
 }
