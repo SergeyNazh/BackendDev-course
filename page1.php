@@ -59,13 +59,13 @@
             <div class="footer-sections">
                 <div class="footer-section">
                     <p>Тема 1. Ознакомление. Настройка окружения.</p>
-                    <a href="#">2.1.Домашняя работа: Hello, World!</a>
-                    <a href="#">4.1. Домашняя работа: Feedback Form.</a>
+                    <a href="/Lab1/index.php">2.1.Домашняя работа: Hello, World!</a>
+                    <a href="/Lab2/page1.php">4.1. Домашняя работа: Feedback Form.</a>
                 </div>
                 <div class="footer-section">
                     <p>Тема 2.Язык программирования PHP.</p>
-                    <a href="#">1.2. Домашняя работа: Solve the equation.</a>
-                    <a href="#">2.2. Домашняя работа: Calculator.</a>
+                    <a href="/Lab3/index.php">1.2. Домашняя работа: Solve the equation.</a>
+                    <a href="/Lab4/index.php">2.2. Домашняя работа: Calculator.</a>
                     <a href="#">5.1.Домашняя работа: "Notebook".</a>
                 </div>
                 <div class="footer-section">
